@@ -1,3 +1,4 @@
+```
 Constructing the phoneme-based lexicon
 Compiling the lexicon and token FSTs
 fstaddselfloops 'echo 47 |' 'echo 152322 |' 
@@ -250,3 +251,4 @@ fstdeterminizestar --use-log=true
 fsttablecompose data/lang_phn_test/T.fst data/lang_phn_test/LG.fst 
 Composing decoding graph TLG.fst succeeded
 Finished adapting LM, results in  /home/vagrant/eesen/asr_egs/tedlium/v2-30ms/lm_build/data/lang_phn_test
+```
